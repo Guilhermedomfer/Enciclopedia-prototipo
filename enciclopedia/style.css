@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+     padding: 0;
+}
+
+
+.apresentacao__conteudo__titulo {
+    font-size: 80px; font-family: Roboto;
+    color: black
+}
+
+.box_title {
+    width: 1510px; /* Largura da caixa */ height: 100px; /* Altura da caixa */ padding: 10px; /* Espaçamento interno */
+  box-align: center;  text-align: center; /* Alinha o texto horizontalmente ao centro */
+  background-color: rgb(247, 243, 243);
+  box-shadow: 10px 10px 20px black;
+  border: 2px solid black;
+}
+
+body{
+    height: 100vh;
+    box-sizing: border-box;
+    background-color:white; color: black;
+}
+
+/* Personaliza o campo de pesquisa */
+input[type="search"] {
+    padding: 10px;    width: 1110px; border: 2px solid black;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efeito quando o usuário clica dentro */
+input[type="search"]:focus {
+    border-color: black;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Personaliza o botão */
+button[type="submit"] {
+    padding: 10px 15px;
+    border: none;
+    background-color: #101110;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 200px;
+}
+
+/* Efeito ao passar o mouse */
+button[type="submit"]:hover {
+    background-color:  black
+}
+
+
+strong{
+    color: rgb(3, 3, 17);
+}
+
+.titulo-destaque{
+    color: #030404;
+}
+.apresentacao{
+    margin: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.apresentacao__conteudo {
+    width: 615px;
+}
+
+
+
+.apresentacao__conteudo__texto {
+    font-family:arial, sans-serif;
+    font-size: 24px;
+}
+
+.botoes_onco {
+    display: flex;
+    justify-content: space-between;
+    width: 40%
+    
+}
+
+.onco_links {    
+    background-color: rgb(245, 242, 242); 
+    text-align: center;    width: 280px;; border-radius: 30px;
+    font-size: px;    color:rgb(16, 14, 14);    border: 3px black;
+    padding: 21.5px 0;  text-decoration: none;
+    border: 2px solid black;   display: block; /* Cada link ocupa a linha inteira */
+    margin-bottom: 10px; /* Espaço entre os links */}
+
+  .h {    font-size:large; font-family: arial;}
+
+
+ body { 
+    font-family: Arial, Helvetica, sans-serif; 
+    line-height: 1.6; 
+    margin: 0; 
+    padding: 0; 
+    color: #111; 
+    background:#f7f7f9; }
+
+    header { 
+        background:#0d0d0d; 
+        color:#f9f8f8; 
+        padding:20px 16px; }
+   
+    header h1 {
+         margin:0; 
+        font-size:1.4rem; }
+    
+    main { 
+        max-width:2000px; 
+        margin:24px auto; 
+        padding:16px; background:#fff; 
+        border-radius:8px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+    
+            h2 { color:#0e0e0f; 
+                 margin-top:1.2rem; }
+    
+     .badge { display:inline-block; 
+              background:#edf2ff; 
+              color:#2b6cb0; 
+              padding:4px 8px; 
+              border-radius:6px;
+              font-size:0.85rem; 
+              margin-bottom:8px; }
+
+    ul { 
+        margin:8px 0 16px 1.2rem; }
+    
+    dl { 
+        margin: 8px 0 16px; }
+    
+    dt { 
+        font-weight:700; 
+        margin-top:8px; }
+    
+    .ref { font-size:0.85rem; 
+        color:#444; 
+        margin-top:20px; 
+        border-top:1px solid #eee;
+        padding-top:12px; }
+    
+    footer { 
+        text-align:center; 
+        font-size:0.85rem; 
+        color:#666; 
+        margin:20px 0; }
+    
+    .pill { 
+        display:inline-block; 
+        background:#e6fffa; 
+        color:#065f46; 
+        padding:6px 10px;
+        border-radius:999px; 
+        font-size:0.85rem; 
+        margin-right:8px; }
+
+       
